@@ -1,4 +1,4 @@
-### MowLib ###
+### [MowLib](https://github.com/Mowmaster/MowLib/wiki) ###
 
 <details open>
 <summary>[[Added Content]]</summary>
