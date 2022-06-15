@@ -1,0 +1,3 @@
+- [Dual Handed Recipes](https://github.com/Mowmaster/MowLib/wiki/Dual-Handed-Recipes)
+- [Custom Machine Crafting](https://github.com/Mowmaster/MowLib/wiki/Custom-Machine-Crafting)
+- [Code Helper Methods](https://github.com/Mowmaster/MowLib/wiki/Code-Helper-Methods)
