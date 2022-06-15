@@ -32,4 +32,4 @@ If item's are defined, the block clicked on will be removed and items will spawn
 
 Otherwise if a block is defined, the block clicked on will be replaced with the new block. 
 
-If the new block is a colorable block (using the MowLib coloring system) and one of the hand items is the [[Color Applicator]] the resulting block will be colored similarly.
+If the new block is a colorable block (using the MowLib coloring system) and one of the hand items is the [[Color Applicator]] the resulting block will be colored similarly. Also if the input block is colored, in v1.19 - 0.1.18 the output block will get that color if neither hand has a colorable item in it.
