@@ -20,7 +20,7 @@
 }
 ```
 
-**blockTarget** : Needs to be the name for the item in game (Also works with tags), this also has to be a block that can be placed in world, as it gets clicked on.
+**blockTarget** : Cannot be null/left blank. Needs to be the name for the item in game (Also works with tags), this also has to be a block that can be placed in world, as it gets clicked on.
 
 **mainHandTool** / **offHandTool** : Cannot be null/left blank. Any Item (or tagged item) can be used, the player holds these in their hands. 
 
