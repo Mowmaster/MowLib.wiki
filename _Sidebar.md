@@ -4,6 +4,7 @@
 <summary>[[Added Content]]</summary>
 
 * [[Color Applicator]]
+* [[Dying Blocks]]
 * [[Repair Note]]
 * [[Misc Additions]]
 
