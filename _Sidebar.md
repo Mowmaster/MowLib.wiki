@@ -14,7 +14,16 @@
 <summary>[[Pack Maker / Dev Stuff]]</summary>
 
 * [[Dual Handed Recipes]]
-* [[Custom Machine Crafting]]
+<details>
+<summary>[[Custom Machine Crafting]]</summary>
+
+* [[Base Type Recipes]]
+* [[Item Hint Recipe]]
+* [[Repair Items Recipes]]
+* [[Render Item Recipe]]
+
+</details>
+
 * [[Code Helper Methods]]
 
 </details>
