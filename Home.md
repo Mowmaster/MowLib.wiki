@@ -1,5 +1,8 @@
 # MowLib
 
+If the Wiki Doesn't Cover your Topic, visit the discord!
+- [Link](https://discord.gg/MJaRHcMx5K)
+
 ### MowLib is a library mod for 1.19+ required by:
 - [Pedestals](https://github.com/Mowmaster/Pedestals/wiki)
 - [Effect Scrolls](https://github.com/Mowmaster/Effect-Scrolls/wiki)
